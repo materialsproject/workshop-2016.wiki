@@ -1,3 +1,6 @@
 Welcome to the workshop-2016 wiki!
 
-[Agenda](Agenda)
+# Agenda
+## Thu morning
+- 09:00-09:15 [Intro](Intro)
+- 09:15-10:30 [Web site](Web site)
