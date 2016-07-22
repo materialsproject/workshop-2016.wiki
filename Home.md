@@ -1,6 +1,7 @@
 Welcome to the workshop-2016 wiki!
 
 # Agenda
+
 ## Thu morning
 - 09:00-09:15 [Intro](S0 Intro)
 - 09:15-10:30 [Web site](S1 Web site)
@@ -11,3 +12,9 @@ Welcome to the workshop-2016 wiki!
 - 13:15-14:30 [Pymatgen core use](S3 Pymatgen core use)
 - 14:30-14:45 coffee
 - 14:45-16:00 [Manual workflow](S4 Manual workflow)
+
+## Thu afternoon
+
+## Fri morning
+
+## Fri afternoon
