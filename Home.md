@@ -1,5 +1,7 @@
 Welcome to the workshop-2016 wiki!
 
+*Tutorial developers*: All tutorials will assume participants have an open Jupyter Notebook server. A Jupyterhub will be set up for those who cannot / choose not to set up a personal server on their laptops. Thus, you can assume all users have access to an isolated filesystem with Linux terminal (via the Jupyter interface) and Notebooks using Python 2 or 3 kernels with Python packages (pymatgen, fireworks, etc.) and MongoDB pre-installed. Indicate in your tutorial's wiki page any dependencies so we can ensure our Jupyterhub Docker containers have them pre-installed.
+
 # Agenda
 
 &dagger; Primary instructor / content developer <br>
