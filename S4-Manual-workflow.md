@@ -1,1 +1,1 @@
-Manually running through a workflow. No database. No use of Fireworks. This is the "hard" way, to motivate the use of FireWorks and MatMethods.
+Manually running through a workflow. No database. No use of Fireworks. No required running of VASP (at worst, before/after directories, like a cooking show). This is the "hard" way, to motivate the use of FireWorks and MatMethods.
