@@ -2,7 +2,7 @@ Welcome to the workshop-2016 wiki!
 
 *Tutorial developers*: All tutorials will assume participants have an open Jupyter Notebook server. A Jupyterhub will be set up for those who cannot / choose not to set up a personal server on their laptops. Thus, you can assume all users have access to an isolated filesystem with Linux terminal (via the Jupyter interface) and Notebooks using Python 2 or 3 kernels with Python packages (pymatgen, fireworks, etc.) and MongoDB pre-installed. Indicate in your tutorial's wiki page any dependencies so we can ensure our served Docker images have them pre-installed.
 
-*Tutorial structure*: Each (1hr 15min) tutorial should be made up of "episodes" that are 10-30 minutes long, *including* 5-10 minutes for one or more exercises.
+*Tutorial structure*: Each (1hr 15min) tutorial should be made up of "episodes" that are 10-30 minutes long, *including* 5-10 minutes for one or more exercises.<sup>[1](#swc-lesson-design)</sup> 
 
 # Agenda
 
@@ -51,3 +51,6 @@ Welcome to the workshop-2016 wiki!
 - 14:45-16:00 [Contributing data to MP](S4 Contributing)
   - **Patrick**&dagger;, **Donny**&Dagger; introduce MPWorks, bulk submission to MPComplete, and MPContribs
   - exercises: ...
+
+# References
+<a name="swc-lesson-design">1</a>: [SWC Lesson Design](http://swcarpentry.github.io/lesson-example/01-design/)
