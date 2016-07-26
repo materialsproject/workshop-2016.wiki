@@ -41,6 +41,6 @@ Welcome to the workshop-2016 wiki!
   - **Shyue** reviews mongo syntax and interfaces (pymongo, pymatgen-db, flamyngo)
   - exercises: ...
 - 14:30-14:45 coffee
-- 14:45-16:00 [Contributing data to MP](S4 MPComplete/Contribs)
+- 14:45-16:00 [Contributing data to MP](S4 MPComplete and MPContribs)
   - **Patrick** introduces MPWorks, bulk submission to MPComplete, and MPContribs
   - exercises: ...
