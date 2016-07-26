@@ -4,9 +4,14 @@ Welcome to the workshop-2016 wiki!
 
 ## Thu morning
 - 09:00-09:15 [Intro](S0 Intro)
+  - **Kristin** gives welcome, overview of MP and of agenda for next two days
 - 09:15-10:30 [Web site](S1 Web site)
+  - **Donny** walks through selection of apps and material detail pages
+  - exercises for finding specific data
 - 10:30-10:45 coffee break
 - 10:45-12:00 [API use](S2 API use)
+  - **Donny** intros MPRester methods, query() syntax, mapidoc repo
+  - exercises for finding specific data
 - 12:00-13:00 lunch
 
 ## Thu afternoon
