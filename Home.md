@@ -53,4 +53,4 @@ Welcome to the workshop-2016 wiki!
   - exercises: ...
 
 # References
-<a name="swc-lesson-design">1</a>: [SWC Lesson Design](http://swcarpentry.github.io/lesson-example/01-design/)
+<a name="swc-lesson-design">1</a>: Software Carpentry lesson [organization](http://swcarpentry.github.io/lesson-example/03-organization/), [design](http://swcarpentry.github.io/lesson-example/01-design/).
