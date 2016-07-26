@@ -5,7 +5,7 @@ Welcome to the workshop-2016 wiki!
 # Agenda
 
 &dagger; Primary instructor / content developer <br>
-&Dagger; Assistant instructor / content developer
+&Dagger; Secondary instructor / content developer
 
 ## Thu morning
 - 09:00-09:15 [Intro](S0 Intro)
