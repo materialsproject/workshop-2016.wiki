@@ -1,3 +1,10 @@
-* Walk through apps.
-  * Which apps? Only some, and just mention existence of others.
-* Walk through material detail page
+* Materials Explorer
+** search modes (Elements, Formula, ...)
+*** by Elements
+- typing in chemical system
+- clicking on elements
+- auto-nelements
+- wildcard elements
+*** by Formula
+- wildcard elements
+** Sidebar filters
