@@ -49,7 +49,7 @@ Welcome to the workshop-2016 wiki!
   - exercises: ...
 - 14:30-14:45 coffee
 - 14:45-16:00 [Contributing data to MP](S4 Contributing)
-  - **Patrick**&dagger;, **Donny**&Dagger; introduce bulk submission to MPComplete, and MPContribs
+  - **Patrick**&dagger;, **Donny**&Dagger; introduce MPContribs
   - exercises: ...
 
 # References
