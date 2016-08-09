@@ -9,6 +9,8 @@ Welcome to the workshop-2016 wiki!
 &dagger; Primary instructor / content developer <br>
 &Dagger; Secondary instructor / content developer
 
+The "primary" instructor is responsible for the section, and the "secondary" person is responsible to the primary, i.e. so the primary doesn't feel overwhelmed and can expect to be able to reach out to someone specific for help if desired.
+
 ## Thu morning
 - 09:00-09:15 [Intro](S0 Intro)
   - **Kristin**&dagger; gives welcome, overview of MP and of agenda for next two days
