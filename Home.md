@@ -30,7 +30,7 @@ The "primary" instructor is responsible for the section, and the "secondary" per
   - **Joey**&dagger;, **Murat**&Dagger; go over useful pmg functionality with example structures
   - exercises: ...
 - 14:30-14:45 coffee
-- 14:45-16:00 [Manual workflow](S4 Manual workflow)
+- 14:45-16:00 [A manual workflow](S4 A Manual workflow)
   - **Shyam**&dagger;, **Joey**&Dagger; walk through a manual workflow.
   - exercises: ...
 
