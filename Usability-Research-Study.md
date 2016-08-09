@@ -1,1 +1,3 @@
 The purpose of this research is to find out what, how and where scientists (users) are using the data analysis and visualization tools. Using ethnographic method and social science influence, the focus of the study is on giving design implications to the tools. By interviewing tool developers and user/scientists we hope to find out key characteristics in data analysis and viz tools and identify gaps and challenges using the tools.
+
+-- Ying-Yu Chen 
