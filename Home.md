@@ -17,7 +17,7 @@ The "primary" instructor is responsible for the section, and the "secondary" per
 - 09:15-10:30 [Web site](S1 Web site)
   - **Donny**&dagger;, **Miao**&Dagger; walk through selection of apps and material detail pages
   - exercises: ...
-  - **Ying-Yu** invites people to sign up for [usability research study](Usability Research Study)
+  - **Ying-Yu** invites people to sign up for her [usability research study](Usability Research Study)
 - 10:30-10:45 coffee break
 - 10:45-12:00 [API use](S2 API use)
   - **Donny**&dagger;, **Patrick**&Dagger; intro MPRester methods, query() syntax, mapidoc repo
