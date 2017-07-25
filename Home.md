@@ -12,7 +12,7 @@ Welcome to the workshop-2016 wiki!
 The "primary" instructor is responsible for the section, and the "secondary" person is responsible to the primary, i.e. so the primary doesn't feel overwhelmed and can expect to be able to reach out to someone specific for help if desired.
 
 ## Thu morning
-- 09:00-09:15 [Intro](S0 Intro)
+- 09:00-09:15 [Intro](Intro)
   - **Kristin**&dagger; gives welcome, overview of MP and of agenda for next two days
 - 09:15-10:30 [Web site](S1 Web site)
   - **Donny**&dagger;, **Miao**&Dagger; walk through selection of apps and material detail pages
